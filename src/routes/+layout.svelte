@@ -1,8 +1,8 @@
 <script lang="ts">
     import "./layout.css";
-    import favicon from "$lib/assets/icons/favicon.svg";
+    import favicon from "#lib/assets/icons/favicon.svg";
     import { ModeWatcher } from "mode-watcher";
-    import Background from "$lib/components/Background/Background.svelte";
+    import Background from "#lib/components/Background/Background.svelte";
 
     let { children } = $props();
 </script>
