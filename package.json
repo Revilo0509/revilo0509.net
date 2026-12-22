@@ -43,7 +43,6 @@
         "@threlte/core": "^8.5.16",
         "@threlte/extras": "^9.21.0",
         "@types/three": "^0.185.3",
-        "discord.js": "^14.27.0",
         "mode-watcher": "^1.1.0",
         "simple-icons": "^16.28.0",
         "three": "^0.185.1"
