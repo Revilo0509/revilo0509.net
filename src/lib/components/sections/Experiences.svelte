@@ -1,5 +1,4 @@
 <script lang="ts">
-    import { Clock, MapPin } from "@lucide/svelte";
 import PageSection from "../PageSection.svelte";
 
     const experiences = [
@@ -9,7 +8,7 @@ import PageSection from "../PageSection.svelte";
             link: "https://zyner.org",
             roles: ["Developer", "Member"],
             start: "2026-03-12",
-            end: "ongoing",
+            end: "2026-11-23",
         },
         {
             icon: "https://sgc.se/_app/immutable/assets/SGC-logo.BSZx-uyf.webp",
