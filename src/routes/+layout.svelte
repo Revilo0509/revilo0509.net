@@ -3,20 +3,8 @@
     import favicon from "$lib/assets/icons/favicon.svg";
     import { ModeWatcher } from "mode-watcher";
     import Background from "$lib/components/Background/Background.svelte";
-    import { onNavigate } from "$app/navigation";
 
     let { children } = $props();
-
-    onNavigate((navigation) => {
-        if (!document.startViewTransition) return;
-
-        return new Promise((resolve) => {
-            document.startViewTransition(async () => {
-                resolve();
-                await navigation.complete;
-            });
-        });
-    });
 </script>
 
 <svelte:head>

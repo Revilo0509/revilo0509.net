@@ -1,8 +1,4 @@
-import { startDiscord } from "$lib/discord";
-import { env } from "$env/dynamic/private";
 import { dev } from "$app/environment";
-
-startDiscord(env.DISCORD_BOT_TOKEN, env.USER_ID, env.GUILD_ID);
 
 import type { Handle } from "@sveltejs/kit";
 
